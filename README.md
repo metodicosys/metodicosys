@@ -59,5 +59,7 @@ https://www.linkedin.com/in/valerio-oropeza/
 
 https://github.com/metodicosys
 
+https://www.youtube.com/@metooropeza
+
 ---
 ⭐️ *Si algún proyecto o estructura te resulta útil para tus pruebas, no dudes en dejarle una estrella!*
