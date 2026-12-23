@@ -1,4 +1,4 @@
-# ¡Hola! - @metodio 👋
+# ¡Hola! - @metodicosys 👋
 
 ### QA Automation Engineer | Mobile, Web, APIs & AI Testing 🤖
 
@@ -19,7 +19,7 @@ Bienvenido a mi espacio de código abierto. Aquí centralizo **demos reales y ar
 
 | Proyecto | Descripción | Tecnologías |
 | :--- | :--- | :--- |
-| **[KARTIQUE--AI-Powered-Smart-Shopping-Assistant](https://github.com/metodicosys/KARTIQUE--AI-Powered-Smart-Shopping-Assistant)** | Proyecto para evaluar asistentes inteligentes mediante DeepEval y Promptfoo. | `Python` `RAG` `AI Evaluation` |
+| **[demo-playwright-agentes-meto ](https://github.com/metodicosys/demo-playwright-agentes-meto)** | Estructura de playwright con skills y agentes. | `Typescript` `AGENTES` `Playwright` |
 | **[demo-karate-meto](https://github.com/metodicosys/demo-karate-meto)** | Demo con estructura base para proyectos de pruebas automatizadas usando Karate DSL. | `Karate DSL` `JavaScript` `Java` |
 | **[appiumframeworksurgir](https://github.com/metodicosys/appiumframeworksurgir)** | Automatización del flujo de creación de solicitud de crédito móvil. | `Java` `Appium` `Maven` |
 | **[demo-mobile-apk-meto](https://github.com/metodicosys/demo-mobile-apk-meto)** | Arquitectura base para pruebas nativas en Android utilizando Page Object Model. | `Java` `Appium` `Android` |
